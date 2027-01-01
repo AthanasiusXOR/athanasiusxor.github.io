@@ -2,7 +2,6 @@
 title: The First Epistle
 description: A Christian ethics outpost, opened contra mundum, where orthodox Christianity meets the work of offensive security. The confession stays public. The craft may not.
 date: 2027-01-01 08:00:00 -0700
-published: false
 pin: true
 tags: [Epistle, Theology, Ethics, Red-Team, Orthodoxy]
 categories: [Theology]

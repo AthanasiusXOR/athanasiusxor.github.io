@@ -2,7 +2,6 @@
 title: The Lab Is Not the Word
 description: Vice-regents may build a lab and rule it, and the lab may uncover the craft. That unveiling is not the truth that comes from Scripture.
 date: 2027-01-01 08:00:00 -0700
-published: false
 tags: [Revelation, Dominion, Infrastructure, Ethics, Red-Team, Doctrine]
 categories: [Theology]
 image:
